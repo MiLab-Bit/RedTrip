@@ -59,7 +59,6 @@ class BuildingEvidence:
 
     road_context: str | None = None
     photo_spot: str | None = None
-    district: str | None = None
 
 
 @dataclass
